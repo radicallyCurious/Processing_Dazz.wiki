@@ -14,3 +14,10 @@ Let's go back to talk about our program now. If your program won't fit inside of
 
 Well, we have a fancy word for that, **data types**. **Data types** allow us to control how much memory our variables, functions, and programs take up. There are five main **data types**. They are: integer, float, double, character, and boolean. They each have a purpose, and they each take up different amounts of memory. Integer allows you to store whole numbers, such as 1, 8, 3, or any other number you can think of up to around 65,000. Float and double allow you to use numbers with a decimal point, so you can store the numbers 2.0, 3.1, 8.5, and so on. Character allows you to store a single letter, such as "a", "v", "h", and so on. Boolean allows you to store either the word "true" or "false"(we'll get to boolean stuff later). Here's a table to help you out:
 
+|Data Type Name|Name in a Program|Values It Can Handle|Amount of Memory|
+|:------------:|:---------------:|:------------------:|:--------------:|
+|Integer       |int              |0 through 2,000,000,000|
+|Float         |float            |
+|Double        |double           |
+|Boolean       |boolean          |
+|Character     |char             |
