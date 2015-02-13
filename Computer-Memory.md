@@ -4,7 +4,7 @@ Do computers have memory like humans do? Well, sort of, but not really.
 
 Imagine a city. In that city there many streets, and each street will have many buildings. Each building will have an address of some sort, which is a way to locate _that specific building_.
 
-Every computer has memory. This memory is like the city we just talked about. Memory has _cells_ (like our city has buildings) which holds some data, namely a series of 1's and 0's because that is what computers understand. Each _cell_ inside of the memory has a certain unique address(just like each building in a city has a unique address). If you know the address of a _cell_ of memory then you can access what that _cell's_ data is(just like if you know the address of a building, you can go inside and look around).
+Every computer has memory. This memory is like the city we just talked about. Memory has _cells_ (like our city has buildings) which holds some data(like buildings have things inside), namely a series of 1's and 0's because that is what computers understand. Each _cell_ inside of the memory has a certain unique address(just like each building in a city has a unique address). If you know the address of a _cell_ of memory then you can access what that _cell's_ data is(just like if you know the address of a building, you can go inside and look around).
 
 Well, so what? Why should I care about memory and cells and addresses? Here's why.
 
